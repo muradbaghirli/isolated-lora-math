@@ -1,0 +1,20 @@
+{
+  "name": "depth_b1__lr0.0001__s1",
+  "kind": "lora",
+  "dataset": "gsm8k",
+  "config": "depth_b1",
+  "lr": 0.0001,
+  "seed": 1,
+  "val_loss": 0.5531098157794817,
+  "test_loss": 0.6512146261825595,
+  "text_loss": 2.831225902534457,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.5531098216541105,
+  "ref_test_loss": 0.6512145986142311,
+  "val_check_diff": 5.874628783431035e-09,
+  "test_check_diff": 2.75683283978978e-08,
+  "smoke": false
+}

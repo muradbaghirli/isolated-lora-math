@@ -1,0 +1,20 @@
+{
+  "name": "lora_all_r8__lr0.0001__s0",
+  "kind": "lora",
+  "dataset": "addition",
+  "config": "lora_all_r8",
+  "lr": 0.0001,
+  "seed": 0,
+  "val_loss": 0.4067916594876684,
+  "test_loss": 0.4177484575019801,
+  "text_loss": 2.850328160856748,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.40679163547433,
+  "ref_test_loss": 0.4177484429016764,
+  "val_check_diff": 2.401333837331876e-08,
+  "test_check_diff": 1.4600303688272476e-08,
+  "smoke": false
+}

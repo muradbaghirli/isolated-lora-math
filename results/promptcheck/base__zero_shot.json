@@ -1,0 +1,17 @@
+{
+  "model": "base",
+  "run": "base",
+  "prompt": "zero_shot",
+  "n_shots": 0,
+  "n_test": 1319,
+  "strict_acc": 0.000758150113722517,
+  "lenient_acc": 0.05079605761940864,
+  "no_number": 0,
+  "study_run": null,
+  "study_strict_acc": null,
+  "study_lenient_acc": null,
+  "max_new_tokens": 256,
+  "gen_batch_size": 64,
+  "time_s": 316.10031628608704,
+  "smoke": false
+}

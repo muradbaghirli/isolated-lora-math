@@ -1,0 +1,17 @@
+{
+  "model": "lora_all_r8",
+  "run": "lora_all_r8__lr0.0001__s0",
+  "prompt": "zero_shot",
+  "n_shots": 0,
+  "n_test": 1319,
+  "strict_acc": 0.37149355572403336,
+  "lenient_acc": 0.36997725549658833,
+  "no_number": 0,
+  "study_run": "lora_all_r8__lr0.0001__s0",
+  "study_strict_acc": 0.37149355572403336,
+  "study_lenient_acc": 0.36997725549658833,
+  "max_new_tokens": 256,
+  "gen_batch_size": 64,
+  "time_s": 269.61040806770325,
+  "smoke": false
+}

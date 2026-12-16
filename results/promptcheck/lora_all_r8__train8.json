@@ -1,0 +1,17 @@
+{
+  "model": "lora_all_r8",
+  "run": "lora_all_r8__lr0.0001__s0",
+  "prompt": "train8",
+  "n_shots": 8,
+  "n_test": 1319,
+  "strict_acc": 0.33206974981046244,
+  "lenient_acc": 0.332827899924185,
+  "no_number": 0,
+  "study_run": null,
+  "study_strict_acc": null,
+  "study_lenient_acc": null,
+  "max_new_tokens": 256,
+  "gen_batch_size": 32,
+  "time_s": 844.4303913116455,
+  "smoke": false
+}

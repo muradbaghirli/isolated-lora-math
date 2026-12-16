@@ -1,0 +1,20 @@
+{
+  "name": "lora_all_r8__lr0.001__s0",
+  "kind": "lora",
+  "dataset": "gsm8k",
+  "config": "lora_all_r8",
+  "lr": 0.001,
+  "seed": 0,
+  "val_loss": 0.6308243984662141,
+  "test_loss": 0.6701616321197856,
+  "text_loss": 3.0599493574824383,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.6308244062781491,
+  "ref_test_loss": 0.6701616342555222,
+  "val_check_diff": 7.811934987778102e-09,
+  "test_check_diff": 2.135736587582926e-09,
+  "smoke": false
+}

@@ -1,0 +1,17 @@
+{
+  "model": "full_ft",
+  "run": "full_ft__lr3e-06__s0",
+  "prompt": "zero_shot",
+  "n_shots": 0,
+  "n_test": 1319,
+  "strict_acc": 0.34950720242608035,
+  "lenient_acc": 0.3502653525398029,
+  "no_number": 0,
+  "study_run": "full_ft__lr3e-06__s0",
+  "study_strict_acc": 0.34950720242608035,
+  "study_lenient_acc": 0.3502653525398029,
+  "max_new_tokens": 256,
+  "gen_batch_size": 64,
+  "time_s": 260.20267033576965,
+  "smoke": false
+}

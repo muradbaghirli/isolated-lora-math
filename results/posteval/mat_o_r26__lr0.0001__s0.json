@@ -1,0 +1,20 @@
+{
+  "name": "mat_o_r26__lr0.0001__s0",
+  "kind": "lora",
+  "dataset": "gsm8k",
+  "config": "mat_o_r26",
+  "lr": 0.0001,
+  "seed": 0,
+  "val_loss": 0.5503213839231461,
+  "test_loss": 0.6498917099530567,
+  "text_loss": 2.830209630791709,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.5503213827425395,
+  "ref_test_loss": 0.6498917075284,
+  "val_check_diff": 1.1806066124719905e-09,
+  "test_check_diff": 2.4246566976415806e-09,
+  "smoke": false
+}

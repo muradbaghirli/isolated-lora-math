@@ -1,0 +1,20 @@
+{
+  "name": "alloc_best_r6__blk1-3__lr0.0001__s1",
+  "kind": "lora",
+  "dataset": "gsm8k",
+  "config": "alloc_best_r6",
+  "lr": 0.0001,
+  "seed": 1,
+  "val_loss": 0.5459393852509148,
+  "test_loss": 0.6407536208212664,
+  "text_loss": 2.830248874882124,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.5459393676234627,
+  "ref_test_loss": 0.6407536249516997,
+  "val_check_diff": 1.7627452053581294e-08,
+  "test_check_diff": 4.130433328697336e-09,
+  "smoke": false
+}

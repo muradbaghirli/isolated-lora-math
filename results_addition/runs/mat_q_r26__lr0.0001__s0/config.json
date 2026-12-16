@@ -1,0 +1,38 @@
+{
+  "run_id": "mat_q_r26__lr0.0001__s0",
+  "lr": 0.0001,
+  "seed": 0,
+  "config": {
+    "name": "mat_q_r26",
+    "kind": "lora",
+    "experiment": "a_matrix",
+    "target_modules": [
+      "q_proj"
+    ],
+    "layers": null,
+    "rank": 26,
+    "lr_group": "lora",
+    "needs_blocks": false,
+    "extra": {}
+  },
+  "args": {
+    "config": "mat_q_r26",
+    "lr": "0.0001",
+    "seed": "0",
+    "blocks": "None",
+    "out": "results_addition/runs",
+    "micro_batch_size": "8",
+    "eval_batch_size": "16",
+    "gen_batch_size": "64",
+    "warmup_steps": "10",
+    "max_grad_norm": "1.0",
+    "eval_every": "50",
+    "max_new_tokens": "256",
+    "max_train_examples": "None",
+    "max_eval_examples": "None",
+    "no_save_adapter": "False",
+    "save_model": "False",
+    "dataset": "addition",
+    "device": "auto"
+  }
+}

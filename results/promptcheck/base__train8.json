@@ -1,0 +1,17 @@
+{
+  "model": "base",
+  "run": "base",
+  "prompt": "train8",
+  "n_shots": 8,
+  "n_test": 1319,
+  "strict_acc": 0.31842304776345715,
+  "lenient_acc": 0.3290371493555724,
+  "no_number": 0,
+  "study_run": "base_8shot__lrNA__s0",
+  "study_strict_acc": 0.31842304776345715,
+  "study_lenient_acc": 0.3290371493555724,
+  "max_new_tokens": 256,
+  "gen_batch_size": 32,
+  "time_s": 1050.4797418117523,
+  "smoke": false
+}

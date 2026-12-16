@@ -1,0 +1,34 @@
+{
+  "run_id": "base_8shot__lrNA__s0",
+  "lr": null,
+  "seed": 0,
+  "config": {
+    "name": "base_8shot",
+    "kind": "fewshot",
+    "experiment": "baseline",
+    "target_modules": [],
+    "layers": null,
+    "rank": 0,
+    "lr_group": "none",
+    "needs_blocks": false,
+    "extra": {}
+  },
+  "args": {
+    "config": "base_8shot",
+    "lr": "None",
+    "seed": "0",
+    "blocks": "None",
+    "out": "results/runs",
+    "micro_batch_size": "8",
+    "eval_batch_size": "16",
+    "gen_batch_size": "64",
+    "warmup_steps": "10",
+    "max_grad_norm": "1.0",
+    "eval_every": "50",
+    "max_new_tokens": "256",
+    "max_train_examples": "None",
+    "max_eval_examples": "None",
+    "no_save_adapter": "False",
+    "device": "auto"
+  }
+}

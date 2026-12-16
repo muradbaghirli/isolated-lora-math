@@ -1,0 +1,42 @@
+{
+  "run_id": "alloc_all_r2__lr0.0001__s1",
+  "lr": 0.0001,
+  "seed": 1,
+  "config": {
+    "name": "alloc_all_r2",
+    "kind": "lora",
+    "experiment": "c_alloc",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "layers": null,
+    "rank": 2,
+    "lr_group": "lora",
+    "needs_blocks": false,
+    "extra": {}
+  },
+  "args": {
+    "config": "alloc_all_r2",
+    "lr": "0.0001",
+    "seed": "1",
+    "blocks": "None",
+    "out": "results/runs",
+    "micro_batch_size": "8",
+    "eval_batch_size": "16",
+    "gen_batch_size": "64",
+    "warmup_steps": "10",
+    "max_grad_norm": "1.0",
+    "eval_every": "50",
+    "max_new_tokens": "256",
+    "max_train_examples": "None",
+    "max_eval_examples": "None",
+    "no_save_adapter": "False",
+    "device": "auto"
+  }
+}

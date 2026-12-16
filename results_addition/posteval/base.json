@@ -1,0 +1,20 @@
+{
+  "name": "base",
+  "kind": "base",
+  "dataset": "addition",
+  "config": "base",
+  "lr": null,
+  "seed": null,
+  "val_loss": 2.9864657800845236,
+  "test_loss": 2.9958635676853937,
+  "text_loss": 2.8264526765569467,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 2.986465761974037,
+  "ref_test_loss": 2.995863555853877,
+  "val_check_diff": 1.8110486443845275e-08,
+  "test_check_diff": 1.1831516655291807e-08,
+  "smoke": false
+}

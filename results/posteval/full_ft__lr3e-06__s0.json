@@ -1,0 +1,20 @@
+{
+  "name": "full_ft__lr3e-06__s0",
+  "kind": "full",
+  "dataset": "gsm8k",
+  "config": "full_ft",
+  "lr": 3e-06,
+  "seed": 0,
+  "val_loss": 0.5355462382479919,
+  "test_loss": 0.6233749613802277,
+  "text_loss": 2.837073659351874,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.5355462292859711,
+  "ref_test_loss": 0.623374954638359,
+  "val_check_diff": 8.96202079214703e-09,
+  "test_check_diff": 6.741868729953637e-09,
+  "smoke": false
+}

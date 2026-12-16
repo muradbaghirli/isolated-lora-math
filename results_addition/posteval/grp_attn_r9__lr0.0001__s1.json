@@ -1,0 +1,20 @@
+{
+  "name": "grp_attn_r9__lr0.0001__s1",
+  "kind": "lora",
+  "dataset": "addition",
+  "config": "grp_attn_r9",
+  "lr": 0.0001,
+  "seed": 1,
+  "val_loss": 0.44824653181357477,
+  "test_loss": 0.46624467685007814,
+  "text_loss": 2.846101563610856,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.44824650022523566,
+  "ref_test_loss": 0.46624462487085705,
+  "val_check_diff": 3.158833911109937e-08,
+  "test_check_diff": 5.197922109401176e-08,
+  "smoke": false
+}

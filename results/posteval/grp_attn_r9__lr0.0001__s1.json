@@ -1,0 +1,20 @@
+{
+  "name": "grp_attn_r9__lr0.0001__s1",
+  "kind": "lora",
+  "dataset": "gsm8k",
+  "config": "grp_attn_r9",
+  "lr": 0.0001,
+  "seed": 1,
+  "val_loss": 0.5466459283205838,
+  "test_loss": 0.6448729247137925,
+  "text_loss": 2.836651834634808,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.5466459240025708,
+  "ref_test_loss": 0.6448729325080959,
+  "val_check_diff": 4.318012947202021e-09,
+  "test_check_diff": 7.794303313879425e-09,
+  "smoke": false
+}

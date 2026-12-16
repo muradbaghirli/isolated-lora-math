@@ -1,0 +1,20 @@
+{
+  "name": "base",
+  "kind": "base",
+  "dataset": "gsm8k",
+  "config": "base",
+  "lr": null,
+  "seed": null,
+  "val_loss": 0.9742232226104227,
+  "test_loss": 1.0448146446106226,
+  "text_loss": 2.8264526765569467,
+  "n_val": 500,
+  "n_test": 1319,
+  "n_text_chunks": 583,
+  "text_chunk_len": 512,
+  "ref_val_loss": 0.9742232071074995,
+  "ref_test_loss": 1.0448146462625136,
+  "val_check_diff": 1.550292316743196e-08,
+  "test_check_diff": 1.6518910683771537e-09,
+  "smoke": false
+}
